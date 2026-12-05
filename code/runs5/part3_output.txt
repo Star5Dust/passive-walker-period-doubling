@@ -1,0 +1,10 @@
+left end of the bracket a_end = 0.00913984615  q_minus on the last sweep interval in [2.945934249973927e-06, 1.4654834780012518e-05]
+[0.009139846150, 0.009139854150] krawczyk True ratio 0.933 strike True glued True  dq_minus/da in [-914.0, -216.3]  q_plus >= 2.1627  q_det >= 0.9187  q_minus in [-2.642e-07, 7.048e-06]
+[0.009139854150, 0.009139862150] krawczyk True ratio 0.400 strike True glued True  dq_minus/da in [-914.1, -216.3]  q_plus >= 2.1627  q_det >= 0.9187  q_minus in [-4.786e-06, 2.527e-06]
+[0.009139862150, 0.009139870150] krawczyk True ratio 0.976 strike True glued True  dq_minus/da in [-914.0, -216.3]  q_plus >= 2.1627  q_det >= 0.9187  q_minus in [-9.307e-06, -1.994e-06]
+left end a = 0.009139846150: tight zero inside the tube: True   q_minus in [5.652704e-06, 5.652772e-06]   gamma = [0.01766936846142 +/- 1.84e-15]
+right end a = 0.009139870150: tight zero inside the tube: True   q_minus in [-7.911250e-06, -7.911182e-06]   gamma = [0.01766938382096 +/- 5.98e-15]
+amplitude of the Theorem C point a2* = [0.00913985615194359573 +/- 5.78e-21]
+Theorem C point lies in the interval [0.00913985415, 0.00913986215] and inside the uniqueness tube of the branch there: True
+   |w_C - base| / U: ['0.007', '0.007', '0.010', '0.007', '0.008', '0.009', '0.009']
+PART 3 VERIFIED: q_minus > 0 on [a_end, a2*), q_minus(a2*) = 0, gamma(a2*) = gamma_2*

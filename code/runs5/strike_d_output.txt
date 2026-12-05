@@ -1,0 +1,12 @@
+runs5/c04.jsonl checked 336 intervals in 17 groups; failures 0
+runs5/c03.jsonl checked 540 intervals in 27 groups; failures 0
+runs5/c05.jsonl checked 260 intervals in 13 groups; failures 0
+runs5/c07.jsonl checked 139 intervals in 7 groups; failures 0
+runs5/c01.jsonl checked 816 intervals in 41 groups; failures 0
+runs5/c02.jsonl checked 902 intervals in 46 groups; failures 0
+runs5/c08.jsonl checked 145 intervals in 8 groups; failures 0
+runs5/c06.jsonl checked 475 intervals in 24 groups; failures 0
+runs5/c09.jsonl checked 235 intervals in 12 groups; failures 0
+runs5/c10.jsonl checked 272 intervals in 14 groups; failures 0
+part 1: 16 amplitude pieces x 2 steps checked; failures 0
+part 3: 3 intervals x 2 steps checked inside part3.py (see part3_output_v3.txt); failures 0

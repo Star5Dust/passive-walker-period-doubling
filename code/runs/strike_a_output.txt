@@ -1,0 +1,4 @@
+runs/stable_0.0035_0.0058.jsonl checked 2455 intervals in 62 groups of 40 ( 0 groups split ); failures 0
+runs/stable_0.0098_0.0150884379.jsonl checked 2385 intervals in 60 groups of 40 ( 0 groups split ); failures 0
+runs/stable_0.0058_0.0098.jsonl checked 2601 intervals in 66 groups of 40 ( 0 groups split ); failures 0
+runs/stable_0.002_0.0035.jsonl checked 2809 intervals in 71 groups of 40 ( 0 groups split ); failures 0

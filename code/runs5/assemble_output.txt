@@ -1,0 +1,11 @@
+chunks: 10  intervals: 4120
+amplitude range: [1/10000, 182796923/20000000000] = [0.0001, 0.00913984615]
+junction at a = 0.001 (runs5/c02.jsonl | runs5/c03.jsonl): bridged by a tight zero: in previous tube True, in next tube True
+junction at a = 0.003 (runs5/c04.jsonl | runs5/c05.jsonl): bridged by a tight zero: in previous tube True, in next tube True
+junction at a = 0.004 (runs5/c05.jsonl | runs5/c06.jsonl): bridged by a tight zero: in previous tube True, in next tube True
+all consecutive intervals are glued ( 3 chunk junctions needed a tight bridging zero )
+lower bounds over all intervals: q_plus >= 1.876e-07, q_minus >= 2.946e-06, q_det >= 0.0022
+gamma along the branch covers [0.015088710618, 0.017669368462]
+intervals with certified d gamma / d a > 0: 1526 of 4120
+interval widths between 1.11e-08 and 7.02e-06; total cpu seconds 7331
+PART 2 VERIFIED

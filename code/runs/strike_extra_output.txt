@@ -1,0 +1,5 @@
+  K/X radius ratio ['0.666', '0.666', '0.666'] ok True
+PD bracket interval [0.0150884379,0.0150884381]: (True, None)
+gamma1* (True, None)
+gamma2* stride0 (True, None)
+gamma2* stride1 (True, None)

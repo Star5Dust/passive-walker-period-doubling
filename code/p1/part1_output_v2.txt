@@ -1,0 +1,40 @@
+=== main tube, b in [0, b1], b1 = a1^2, a1 = 1e-4
+main attempt 0 full: True  (S,A) subsystem: True  max ratio 0.501 / 0.500
+  m1     centre  2.3716650327679070e-01 slope  1.279376e+02 U 8.67e-10  range over [0,b1]: [0.23717 +/- 4.14e-6]
+  m2     centre -2.3192763752802556e-01 slope -1.122212e+02 U 7.59e-10  range over [0,b1]: [-0.231928 +/- 9.24e-7]
+  m3     centre  3.9124076255073130e+00 slope -3.173951e+02 U 8.18e-10  range over [0,b1]: [3.91241 +/- 3.97e-6]
+  d2     centre -7.6200867434953790e-01 slope  2.600802e+02 U 4.75e-10  range over [0,b1]: [-0.76201 +/- 2.63e-6]
+  d3     centre  1.8371267916381228e+01 slope  4.064684e+03 U 9.39e-08  range over [0,b1]: [18.3713 +/- 5.25e-5]
+  gamma  centre  1.5088574368935842e-02 slope  2.728575e+01 U 1.79e-10  range over [0,b1]: [0.015089 +/- 5.63e-7]
+  eps2   centre -9.7831252889506345e+02 slope -1.664355e+07 U 2.78e+00  range over [0,b1]: [-9.8e+2 +/- 3.17]
+  eps3   centre -6.9197953183925347e+04 slope -1.094109e+09 U 1.87e+02  range over [0,b1]: [-6.9e+4 +/- 2.97e+2]
+  f1     centre -2.3502122910135522e+01 slope  2.818510e+05 U 1.23e-05  range over [0,b1]: [-23.50 +/- 3.54e-3]
+  f2     centre  1.0029283553676372e+01 slope -2.983979e+05 U 1.17e-05  range over [0,b1]: [10.03 +/- 2.22e-3]
+  f3     centre -8.8464843602991050e+02 slope -3.564604e+05 U 5.41e-05  range over [0,b1]: [-884.65 +/- 3.38e-3]
+  ell    centre  1.1938087268135008e+04 slope  1.209163e+08 U 2.04e+01  range over [0,b1]: [1.19e+4 +/- 48.9]
+ell in [1.19e+4 +/- 48.9]  positive: True
+lambda = -1 + b ell: at b1 lambda in [-0.999881 +/- 4.89e-7]
+mu1 = lambda^2 >=  [0.999761036329803 +/- 1.97e-16]
+=== tight zero at b = 0 and at b = b1
+b=0  attempt 0 full: True  (S,A) subsystem: True  max ratio 0.500 / 0.500
+b=b1 attempt 0 full: True  (S,A) subsystem: True  max ratio 0.501 / 0.500
+b=0 tight zero inside the main tube: True  max radius of tight enclosure 6.18e-13
+b=b1 tight zero inside the main tube: True  max radius of tight enclosure 4.68e-08
+b=0: theta0 = [0.23716586359158 +/- 8.58e-15]  thetadot0 = [-0.2319270764240 +/- 2.09e-14]  T = [3.9124092124805 +/- 1.31e-14]  gamma = [0.01508843794112 +/- 2.05e-15]
+     d = [-0.7620099747429 +/- 1.99e-14] [18.371247593077 +/- 8.16e-13]  ell(0) = [11937.4827452 +/- 2.17e-8]
+=== identification of the b = 0 point with the period-doubling point of Theorem B
+  K/X radius ratio ['0.666', '0.666', '0.666'] ok True
+gamma(0) inside the bracket: True   fixed point inside the uniqueness box of the bracket: True   dq_minus/dgamma on bracket in [-154.385, -152.909]
+=== junction with the amplitude sweep at a = a1
+Part-1 orbit at a1 inside the uniqueness region of the first sweep interval: True
+   margins (|w - base| upper / U): ['0.465', '0.485', '0.500', '0.465', '0.485', '0.491', '0.488']
+gamma(a1) in [0.0150887108 +/- 8.97e-11]
+=== heelstrike convention on a in [0, a1] (direct integration on boxes)
+  a in [0.00e+00, 2.50e-05]: no early strike: True
+  a in [2.50e-05, 5.00e-05]: no early strike: True
+  a in [5.00e-05, 7.50e-05]: no early strike: True
+  a in [7.50e-05, 1.00e-04]: no early strike: True
+=== determinant of the two-stride monodromy on a in [0, a1]
+  det M in [0.061991, 0.115167] for all a in [0, a1] (1000 pieces)
+|det M| <= 0.115167 < mu1_min: True   (so the second multiplier det/mu1 lies inside the unit disc)
+PART 1 VERIFIED
