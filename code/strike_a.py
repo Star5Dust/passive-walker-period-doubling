@@ -47,3 +47,5 @@ if __name__ == "__main__":
                     nbad += 1
                     print("FAIL", r['a'], r['b'], tb3, flush=True)
     print(sys.argv[1], "checked", len(recs), "intervals in", ngroups, "groups of", gs, "(", nsplit, "groups split ); failures", nbad, flush=True)
+    if nbad:
+        raise SystemExit(1)

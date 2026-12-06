@@ -80,3 +80,5 @@ if __name__ == "__main__":
     gs = int(sys.argv[2]) if len(sys.argv) > 2 else 20
     nbad, ng = run(recs, gs)
     print(sys.argv[1], "checked", len(recs), "intervals in", ng, "groups; failures", nbad, flush=True)
+    if nbad:
+        raise SystemExit(1)

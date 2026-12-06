@@ -103,6 +103,8 @@ if __name__ == "__main__":
         print("radius", r, "ok", ok, "max K rad %.1e" % max(float(k.rad()) for k in K))
         if ok:
             break
+    if not ok:
+        raise SystemExit("FAILED: no trial radius passed the Krawczyk test")
     Kx = [K[i].intersection(W[i]) for i in range(len(K))]
     n = (len(Kx) - 1) // 3
     print("gamma* in", Kx[-1].str(30))

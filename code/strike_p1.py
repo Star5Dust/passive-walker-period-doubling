@@ -22,3 +22,5 @@ for k in range(16):
         if not ok:
             nb += 1
 print("part 1: 16 amplitude pieces x 2 steps checked; failures", nb)
+if nb:
+    raise SystemExit(1)
