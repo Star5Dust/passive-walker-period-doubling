@@ -1,0 +1,11 @@
+# Theorem 4 (unstable parents), commands actually run (python3 unst.py sweep n g_lo g_hi out start.npy)
+1 150884381/10000000000 2/125 runsU/u1a.jsonl u1_start_0.0150884381.npy
+1 2/125 17/1000 runsU/u1b.jsonl u1_start_0.0160.npy
+1 17/1000 1817/100000 runsU/u1c.jsonl u1_start_0.0170.npy
+2 176693749/10000000000 1817/100000 runsU/u2a.jsonl u2_start_0.0176693749.npy   # stopped by hand at 4429958787862559/250000000000000000
+2 4429958787862559/250000000000000000 89/5000 runsU/u2a2.jsonl u2_start_0.0177.npy
+2 89/5000 9/500 runsU/u2b.jsonl u2_start_0.0178.npy                              # stopped by hand at 1118100829497319/62500000000000000
+2 1118100829497319/62500000000000000 359/20000 runsU/u2b2.jsonl u2_start_0.0179.npy
+2 359/20000 9/500 runsU/u2b3.jsonl u2_start_0.01795.npy
+2 9/500 1817/100000 runsU/u2c.jsonl u2_start_0.018.npy
+# files in assembly order: u1a u1b u1c ; u2a u2a2 u2b u2b2 u2b3 u2c  (u2a and u2b have no 'done' line; contiguity is checked by assembleU.py)

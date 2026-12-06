@@ -1,0 +1,8 @@
+gamma_4* stride 0 strong heelstrike check True
+gamma_4* stride 1 strong heelstrike check True
+gamma_4* stride 2 strong heelstrike check True
+gamma_4* stride 3 strong heelstrike check True
+gamma_4* stride 4 strong heelstrike check True
+gamma_4* stride 5 strong heelstrike check True
+gamma_4* stride 6 strong heelstrike check True
+gamma_4* stride 7 strong heelstrike check True

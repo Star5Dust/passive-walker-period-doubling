@@ -1,0 +1,6 @@
+Krawczyk True
+d q_minus / d gamma along the branch on the bracket: [-8.8e+2 +/- 9.08]  negative: True
+q_plus > 0: True  q_det > 0: True
+Theorem C point inside Z: True  gamma_2* inside the bracket: True
+step 0 strong heelstrike check True
+step 1 strong heelstrike check True

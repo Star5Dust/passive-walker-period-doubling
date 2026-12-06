@@ -1,0 +1,5 @@
+intervals 1172  slope range [150884381/10000000000, 1817/100000] = [0.015088438100, 0.018170000000]
+max upper bound of q_minus -1.630895e-08   min lower bound of q_plus 2.586791   min lower bound of q_det 0.560247
+interval widths between 1.842e-09 and 4.617e-06; total seconds of successful intervals 2596
+theta0 range of the boxes [0.237166, 0.251943]
+UNSTABLE SWEEP VERIFIED

@@ -1,0 +1,3 @@
+runsU/u1a.jsonl checked 489 intervals in 13 groups of 40 ( 0 groups split ); failures 0
+runsU/u1b.jsonl checked 325 intervals in 9 groups of 40 ( 0 groups split ); failures 0
+runsU/u1c.jsonl checked 358 intervals in 9 groups of 40 ( 0 groups split ); failures 0
