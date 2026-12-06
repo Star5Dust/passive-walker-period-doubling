@@ -1,0 +1,13 @@
+chunks: 11  intervals: 1958
+amplitude range: [1/10000, 621/250000] = [0.0001, 0.002484]
+junction at a = 0.001 (runs4/c03.jsonl | runs4/c04.jsonl): bridged by a tight zero: in previous tube True, in next tube True
+junction at a = 0.0018 (runs4/c05b.jsonl | runs4/c05c.jsonl): bridged by a tight zero: in previous tube True, in next tube True
+junction at a = 0.00195 (runs4/c05c.jsonl | runs4/c05d.jsonl): bridged by a tight zero: in previous tube True, in next tube True
+junction at a = 0.0021 (runs4/c05d.jsonl | runs4/c06.jsonl): bridged by a tight zero: in previous tube True, in next tube True
+junction at a = 0.00242 (runs4/c07.jsonl | runs4/c08.jsonl): bridged by a tight zero: in previous tube True, in next tube True
+all consecutive intervals are glued ( 5 chunk junctions needed a tight bridging zero )
+smallest lower ends over all intervals (each checked > 0 in arb before writing): q_plus 2.008373078e-04, q_minus 6.973852317e-05, q_det 1.531271199e-01
+hull of all gamma boxes (display values, not a coverage claim; coverage follows from continuity + IVT): [0.017670152734, 0.018159890072]
+intervals whose archived record shows d gamma / d a > 0 (supplementary, recorded before the rigorous seed check of review item 8; not used by the theorem): 1361 of 1958
+interval widths between 3.75e-08 and 4.12e-06; total cpu seconds 10594
+PART 2 VERIFIED

@@ -1,0 +1,5 @@
+chunks 8  intervals 6561  slope range [1/500, 19/1000]
+max upper bound of q_plus = 1 - tr + det over all intervals: -0.4690 (< 0: one real multiplier > 1)
+intervals without a proved convention-(a) early zero: 0
+interval widths between 1.36e-07 and 1.36e-05; total seconds of successful intervals 9763
+THEOREM E SWEEP VERIFIED

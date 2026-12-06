@@ -1,0 +1,16 @@
+# amplitude sweep of the period-4 branch, as actually run (cloud, 4 cores, 2026-12-06)
+# lo hi out start [env]
+1e-4 2e-4 runs4/c01.jsonl w4_9.95e-05.npy
+2e-4 5e-4 runs4/c02.jsonl w4_1.98e-04.npy
+5e-4 1e-3 runs4/c03.jsonl w4_4.97e-04.npy
+1e-3 1.6e-3 runs4/c04.jsonl w4_9.90e-04.npy
+1.6e-3 2.1e-3 runs4/c05.jsonl w4_1.57e-03.npy   # stopped by hand at 1642915457310519/10^18 (done marker = last verified b)
+1642915457310519/1000000000000000000 1.8e-3 runs4/c05b.jsonl s4_0.00164292.npy BASES=qr
+1.8e-3 1.95e-3 runs4/c05c.jsonl s4_0.0018.npy BASES=qr
+1.95e-3 2.1e-3 runs4/c05d.jsonl s4_0.00195.npy BASES=qr
+2.1e-3 2.3e-3 runs4/c06.jsonl s4_0.0021.npy
+2.3e-3 2.42e-3 runs4/c07.jsonl s4_0.0023.npy
+2.42e-3 0.002484 runs4/c08.jsonl s4_0.00242.npy
+# start files: w4_*.npy from trace4.py, s4_*.npy from mkstart4.py / mkstart4b.py (floating point, not part of the proof)
+# BASES=qr: orbit4 uses orthogonal (Schur + QR) bases instead of Floquet eigenvector bases (needed near the
+# collision of the two multipliers around a ~ 1.6e-3 .. 1.95e-3); any invertible bases give a valid enclosure.

@@ -1,0 +1,2 @@
+gamma = 0.009: Krawczyk True  q_plus in [-1.623319570 +/- 4.03e-10]  unstable True  convention (b) valid True  convention (a) violated in time window (1.6171875, 2.1484375)
+ theta0 [0.1939373698101818 +/- 8.31e-17]  thetadot0 [-0.2038669274420069 +/- 9.39e-17]  T [3.09610586807816 +/- 6.26e-15]

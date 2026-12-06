@@ -6,6 +6,8 @@ Code and verification logs for the paper
 
 The model is the simplest walking model of Garcia, Chatterjee, Ruina and Coleman (1998), with the slope γ as its only parameter. All proofs use ball arithmetic (Arb, through `python-flint`) and rigorous Taylor integration with a priori enclosures and Lagrange remainders. Floating-point code is used only to produce approximate centres; it does not enter the proofs.
 
+**Second paper.** The folder [`period4/`](period4/) contains the code and logs for the third period doubling, the stable period-four gait and the short-period solution (see `period4/README.md`).
+
 ## Results and where they are verified
 
 | Theorem | Statement (short) | Scripts | Logs |

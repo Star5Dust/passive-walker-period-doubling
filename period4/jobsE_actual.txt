@@ -1,0 +1,9 @@
+1/500 3/1000 runsE2/e01.jsonl sh_0.0020.npy
+3/1000 9/2000 runsE2/e02.jsonl sh_0.0030.npy
+9/2000 7/1000 runsE2/e03.jsonl sh_0.0045.npy
+7/1000 1/100 runsE2/e04.jsonl sh_0.0070.npy
+1/100 7/500 runsE2/e05.jsonl sh_0.0100.npy
+7/500 31/2000 runsE2/e06.jsonl sh_0.0140.npy
+31/2000 17/1000 runsE2/e07.jsonl sh_0.0155.npy
+17/1000 19/1000 runsE2/e08.jsonl sh_0.0170.npy
+# e06 originally 7/500 -> 19/1000; stopped by hand after 29 intervals and split into e06-e08 to use idle cores

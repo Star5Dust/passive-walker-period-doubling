@@ -1,0 +1,61 @@
+=== main tube, b in [0, b1], b1 = a1^2, a1 = 1e-4
+main newton residual 2.56e-11
+main attempt 0 full: True  (S,A) subsystem: True  max ratio 0.501 / 0.501
+  m0_1    centre  2.3954347309070598e-01 slope  3.360126e+02 U 4.84e-10  range over [0,b1]: [0.23954 +/- 5.16e-6]
+  m0_2    centre -2.3517829832281306e-01 slope -2.880091e+02 U 4.15e-10  range over [0,b1]: [-0.23518 +/- 3.15e-6]
+  m0_3    centre  3.7137765474029787e+00 slope -4.235981e+02 U 1.23e-09  range over [0,b1]: [3.71378 +/- 5.58e-6]
+  m1_1    centre  2.5782330695056316e-01 slope  3.603239e+02 U 6.45e-10  range over [0,b1]: [0.25782 +/- 5.11e-6]
+  m1_2    centre -2.4866672069724713e-01 slope -2.932815e+02 U 5.28e-10  range over [0,b1]: [-0.24867 +/- 4.75e-6]
+  m1_3    centre  4.0564774579596898e+00 slope  2.357150e+02 U 1.17e-09  range over [0,b1]: [4.05648 +/- 3.73e-6]
+  d0_2    centre -6.8249074572976842e-01 slope  1.102380e+03 U 1.64e-09  range over [0,b1]: [-0.68249 +/- 6.26e-6]
+  d0_3    centre  2.1519666845357381e+01 slope  2.854246e+04 U 3.91e-08  range over [0,b1]: [21.520 +/- 4.76e-4]
+  d1_1    centre -2.2217118366192329e-01 slope -9.420381e+02 U 5.40e-09  range over [0,b1]: [-0.22217 +/- 5.90e-6]
+  d1_2    centre  3.0256885178760989e-01 slope  8.484982e+02 U 5.00e-09  range over [0,b1]: [0.30257 +/- 5.40e-6]
+  d1_3    centre  5.0848597574493306e+00 slope -1.525620e+04 U 4.43e-08  range over [0,b1]: [5.085 +/- 2.17e-4]
+  gamma   centre  1.7669763817910696e-02 slope  7.779245e+01 U 1.24e-10  range over [0,b1]: [0.017670 +/- 6.26e-7]
+  eps0_2  centre  1.6342134121897991e+03 slope  3.203530e+08 U 4.74e-02  range over [0,b1]: [1.63e+3 +/- 5.84]
+  eps0_3  centre  1.0983529714345736e+05 slope  1.950940e+10 U 2.79e+00  range over [0,b1]: [1.10e+5 +/- 2.64e+2]
+  eps1_1  centre -3.9679980568818966e+04 slope -3.928084e+09 U 2.10e-01  range over [0,b1]: [-3.97e+4 +/- 39.8]
+  eps1_2  centre  2.3567122811490368e+04 slope  2.373387e+09 U 8.91e-01  range over [0,b1]: [2.36e+4 +/- 45.2]
+  eps1_3  centre -1.1832325736120860e+06 slope -1.110278e+11 U 6.98e+01  range over [0,b1]: [-1.183e+6 +/- 8.23e+2]
+  f0_1    centre  2.5377083749028012e+02 slope  2.161832e+07 U 1.97e-04  range over [0,b1]: [2.54e+2 +/- 0.338]
+  f0_2    centre -1.7469667050369850e+02 slope -1.501594e+07 U 1.40e-04  range over [0,b1]: [-174.7 +/- 0.0785]
+  f0_3    centre  5.4110715068334448e+03 slope  4.425575e+08 U 3.90e-03  range over [0,b1]: [5.41e+3 +/- 3.29]
+  f1_1    centre -1.8393814696666368e+02 slope -4.506936e+06 U 3.03e-05  range over [0,b1]: [-183.9 +/- 0.0607]
+  f1_2    centre  1.4753868049791203e+02 slope  5.995395e+06 U 4.52e-05  range over [0,b1]: [147.5 +/- 0.0687]
+  f1_3    centre -2.7927839095076074e+03 slope  9.258899e+07 U 1.25e-03  range over [0,b1]: [-2.793e+3 +/- 0.680]
+  ell     centre  1.4962658828679164e+05 slope  1.373114e+10 U 1.06e+01  range over [0,b1]: [1.50e+5 +/- 4.48e+2]
+ell in [1.50e+5 +/- 4.48e+2]  positive: True
+lambda = -1 + b ell: at b1 lambda in [-0.99850 +/- 4.48e-6]
+mu1 = lambda^2 >=  [0.997008229769827 +/- 3.38e-16]
+=== tight zero at b = 0 and at b = b1
+b=0  newton residual 6.68e-11
+b=0  attempt 0 full: True  (S,A) subsystem: True  max ratio 0.500 / 0.500
+b=b1 newton residual 6.25e-12
+b=b1 attempt 0 full: True  (S,A) subsystem: True  max ratio 0.501 / 0.501
+b=0 tight zero inside the main tube: True  max radius of tight enclosure (orbit part) 1.19e-12
+b=b1 tight zero inside the main tube: True  max radius of tight enclosure (orbit part) 2.18e-08
+b=0: m0 = ['[0.2395417930447 +/- 3.64e-14]', '[-0.2351768582898 +/- 3.27e-14]', '[3.7137786653827 +/- 5.27e-14]']  m1 = ['[0.2578215053486 +/- 5.14e-14]', '[-0.24866525430092 +/- 9.18e-15]', '[4.0564762794019 +/- 6.08e-14]']  gamma = [0.01766937486246 +/- 5.12e-15]
+     ell(0) = [149557.986887 +/- 5.40e-7]
+=== identification of the b = 0 point with the period-doubling point of Theorem C
+augmented period-2 system: Krawczyk on the box of radius 1e-09 around the Theorem C point: True
+b=0 point inside that uniqueness box: True   (|b=0 point - Theorem C point| max 2.76e-14)
+=== junction with the amplitude sweep at a = a1
+Part-1 orbit at a1 inside the uniqueness region of the first sweep interval: False
+   margins (|w - base| upper / U): ['1.580', '1.430', '0.284', '0.990', '1.010', '0.512', '1.580', '1.428', '0.283', '0.994', '1.016', '0.514', '1.044']
+   archived end_lo of the first sweep interval inside the bridge region: True
+bridge at a1: point Krawczyk ok True (ratio 0.000); Part-1 enclosure inside its region True; sweep uniqueness box inside its region True
+gamma(a1) in [0.0176701528 +/- 6.81e-11]
+=== heelstrike conventions on a in [0, a1] (direct integration on boxes, four strides)
+  a in [0.000e+00, 1.250e-05]: convention (a) check True, strong check (conventions agree) True
+  a in [1.250e-05, 2.500e-05]: convention (a) check True, strong check (conventions agree) True
+  a in [2.500e-05, 3.750e-05]: convention (a) check True, strong check (conventions agree) True
+  a in [3.750e-05, 5.000e-05]: convention (a) check True, strong check (conventions agree) True
+  a in [5.000e-05, 6.250e-05]: convention (a) check True, strong check (conventions agree) True
+  a in [6.250e-05, 7.500e-05]: convention (a) check True, strong check (conventions agree) True
+  a in [7.500e-05, 8.750e-05]: convention (a) check True, strong check (conventions agree) True
+  a in [8.750e-05, 1.000e-04]: convention (a) check True, strong check (conventions agree) True
+=== determinant of the four-stride monodromy on a in [0, a1]
+  det M in [-0.012133, 0.025369] for all a in [0, a1] (200 pieces)
+|det M| <= 0.025369 < mu1_min: True   (so the second multiplier det/mu1 lies inside the unit disc)
+PART 1 VERIFIED

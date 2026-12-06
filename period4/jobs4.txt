@@ -1,0 +1,6 @@
+1e-4 2e-4 runs4/c01.jsonl w4_9.95e-05.npy
+2e-4 5e-4 runs4/c02.jsonl w4_1.98e-04.npy
+5e-4 1e-3 runs4/c03.jsonl w4_4.97e-04.npy
+1e-3 1.6e-3 runs4/c04.jsonl w4_9.90e-04.npy
+1.6e-3 2.1e-3 runs4/c05.jsonl w4_1.57e-03.npy
+2.1e-3 0.002484 runs4/c06.jsonl w4_1.97e-03.npy
