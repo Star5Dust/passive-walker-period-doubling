@@ -8,6 +8,8 @@ The model is the simplest walking model of Garcia, Chatterjee, Ruina and Coleman
 
 **Second paper.** The folder [`period4/`](period4/) contains the code and logs for the third period doubling, the stable period-four gait and the short-period solution (see `period4/README.md`).
 
+**Chaotic gaits.** The folder [`chaos/`](chaos/) contains the CAPD code, designs and logs for the computer-assisted proof of positive topological entropy for every slope in explicit intervals near γ ≈ 0.019 (see `chaos/README.md`).
+
 **Third paper.** The folder [`compass_gait/`](compass_gait/) contains the code and logs for the first two period doublings of the passive compass-gait walker (Goswami–Thuilot–Espiau model, β = 2) and the stable period-one and period-two branches around them (see `compass_gait/README.md`).
 
 ## Results and where they are verified

@@ -1,0 +1,5 @@
+cells 1115 holes filled 0
+level 0 checked 1115 to subdivide 1
+level 1 checked 4 to subdivide 0
+min q lower bound 0.02636 (exact 0.026360871700921353 = 0x1.afe582765e5b7p-6)
+RESULT D VERIFIED cells 1115 boxes ok 1118

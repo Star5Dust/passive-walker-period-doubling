@@ -1,0 +1,25 @@
+slopes [0.019317626953125, 0.0193328857421875]  K=4 smax=4e-05 smaxg=4e-05
+set 0 U-Ea>0 on (tBL,tTL] True 0.5800441346809063
+set 0 U-L>0 on [tTL,tBR] True 0.00012296834703630322
+set 0 Eb-L>0 on [tBR,tTR) True 0.20102080507616418
+set 0 Mid-Ea>0 on (a,tTL] True 0.5791647964580212
+set 0 Mid-L>0 on [tTL,b] True 5.386849688419795e-05
+set 0 U-Mid>0 on [a,tBR] True 6.733350419455724e-05
+set 0 Eb-Mid>0 on [tBR,b) True 0.2545678302323378
+set 1 U-Ea>0 on (tBL,tTL] True 0.10277613373477776
+set 1 U-L>0 on [tTL,tBR] True 0.0001225788100954815
+set 1 Eb-L>0 on [tBR,tTR) True 0.1548160184444914
+set 1 Mid-Ea>0 on (a,tTL] True 0.11498390381881018
+set 1 Mid-L>0 on [tTL,b] True 6.258388400330818e-05
+set 1 U-Mid>0 on [a,tBR] True 5.784374223900213e-05
+set 1 Eb-Mid>0 on [tBR,b) True 0.15355360618655908
+disjoint 0 1 True 0.0
+step 1: 326 pieces, max normal width 1.20e-06, 5s
+step 2: 517 pieces, max normal width 8.40e-07, 14s
+step 3: 1698 pieces, max normal width 3.26e-06, 40s
+step 4: 1698 pieces, max normal width 5.31e-07, 69s
+exit edges of set 0 Ea -> {'l'} Eb -> {'r'} OK
+exit edges of set 1 Ea -> {'r'} Eb -> {'l'} OK
+margins {'A': 0.0004883560683485166, 'U': 5.4355151267798516e-05, 'L': 4.994148933553292e-05}
+v2 protocol: hex transfer; max input scale max_k(|c_k|+sum|g_k|) = 0.26704812002588546; split children certified 3060, worst residual/pad 2.770e-02
+RESULT ALL COVERINGS VERIFIED (D-containment of intermediate boundaries checked separately)

@@ -1,0 +1,43 @@
+slopes [0.018937057495117187, 0.018952316284179687]  K=7 smax=5e-05 smaxg=5e-05
+set 0 U-Ea>0 on (tBL,tBR] True 0.16728476940740422
+set 0 Eb-Ea>0 on [tBR,tTL] True 0.00014822621099229086
+set 0 Eb-L>0 on [tTL,tTR) True 0.15022744548352543
+set 0 Mid-Ea>0 on (a,b] True 0.15082318002251857
+set 0 Eb-Mid>0 on [a,b) True 0.16642603889559612
+set 1 U-Ea>0 on (tBL,tBR] True 0.1869428770194837
+set 1 Eb-Ea>0 on [tBR,tTL] True 0.000146259221722213
+set 1 Eb-L>0 on [tTL,tTR) True 0.17177002924252727
+set 1 Mid-Ea>0 on (a,b] True 0.17367281108071958
+set 1 Eb-Mid>0 on [a,b) True 0.18438309886902568
+set 2 U-Ea>0 on (tBL,tBR] True 0.21428252119997657
+set 2 Eb-Ea>0 on [tBR,tTL] True 9.19128299849601e-05
+set 2 Eb-L>0 on [tTL,tTR) True 0.20361718049524383
+set 2 Mid-Ea>0 on (a,b] True 0.20788941079120002
+set 2 Eb-Mid>0 on [a,b) True 0.21047530391708297
+set 3 U-Ea>0 on (tBL,tBR] True 0.17834309604591062
+set 3 Eb-Ea>0 on [tBR,tTL] True 0.00012317908171228292
+set 3 Eb-L>0 on [tTL,tTR) True 0.19753172127771812
+set 3 Mid-Ea>0 on (a,b] True 0.19352208725852357
+set 3 Eb-Mid>0 on [a,b) True 0.18164706212443232
+disjoint 0 1 True 7.977481256590983e-05
+disjoint 0 2 True 0.0
+disjoint 0 3 True 0.0
+disjoint 1 2 True 0.00027755882732616153
+disjoint 1 3 True 0.0
+disjoint 2 3 True 0.0
+step 1: 630 pieces, max normal width 7.25e-07, 10s
+step 2: 1380 pieces, max normal width 1.18e-06, 33s
+step 3: 1704 pieces, max normal width 1.22e-06, 60s
+step 4: 2444 pieces, max normal width 1.24e-06, 100s
+step 5: 3458 pieces, max normal width 3.97e-06, 153s
+  step 6: 12 retries
+step 6: 7918 pieces, max normal width 2.16e-06, 282s
+  step 7: 18 retries
+step 7: 24968 pieces, max normal width 2.71e-06, 683s
+exit edges of set 0 Ea -> {'r'} Eb -> {'l'} OK
+exit edges of set 1 Ea -> {'l'} Eb -> {'r'} OK
+exit edges of set 2 Ea -> {'r'} Eb -> {'l'} OK
+exit edges of set 3 Ea -> {'l'} Eb -> {'r'} OK
+margins {'A': 0.0013475368850534852, 'U': 0.00019139162778165726, 'L': 8.512706565832104e-05}
+v2 protocol: hex transfer; max input scale max_k(|c_k|+sum|g_k|) = 0.2650571628420787; split children certified 44501, worst residual/pad 2.776e-02
+RESULT ALL COVERINGS VERIFIED (D-containment of intermediate boundaries checked separately)

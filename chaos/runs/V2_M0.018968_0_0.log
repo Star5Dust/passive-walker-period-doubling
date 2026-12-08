@@ -1,0 +1,42 @@
+slopes [0.018967575073242187, 0.018982833862304687]  K=7 smax=5e-05 smaxg=5e-05
+set 0 U-Ea>0 on (tBL,tBR] True 0.1647491225477833
+set 0 Eb-Ea>0 on [tBR,tTL] True 0.0001375643448738228
+set 0 Eb-L>0 on [tTL,tTR) True 0.14856268325049518
+set 0 Mid-Ea>0 on (a,b] True 0.15008222295710924
+set 0 Eb-Mid>0 on [a,b) True 0.16270833340906746
+set 1 U-Ea>0 on (tBL,tBR] True 0.18791585967871166
+set 1 Eb-Ea>0 on [tBR,tTL] True 0.0001365440227603019
+set 1 Eb-L>0 on [tTL,tTR) True 0.17272015996991075
+set 1 Mid-Ea>0 on (a,b] True 0.17537539960219228
+set 1 Eb-Mid>0 on [a,b) True 0.1843844771206436
+set 2 U-Ea>0 on (tBL,tBR] True 0.21472282657647584
+set 2 Eb-Ea>0 on [tBR,tTL] True 9.006921400822277e-05
+set 2 Eb-L>0 on [tTL,tTR) True 0.20423975976598327
+set 2 Mid-Ea>0 on (a,b] True 0.20826919400564883
+set 2 Eb-Mid>0 on [a,b) True 0.2107978994130773
+set 3 U-Ea>0 on (tBL,tBR] True 0.18309116428941644
+set 3 Eb-Ea>0 on [tBR,tTL] True 0.00012432331241756523
+set 3 Eb-L>0 on [tTL,tTR) True 0.20159174855494413
+set 3 Mid-Ea>0 on (a,b] True 0.19730174935490608
+set 3 Eb-Mid>0 on [a,b) True 0.1863727854726042
+disjoint 0 1 True 0.0001065905626071919
+disjoint 0 2 True 0.0
+disjoint 0 3 True 0.0
+disjoint 1 2 True 0.0002775876975089173
+disjoint 1 3 True 0.0
+disjoint 2 3 True 0.0
+step 1: 613 pieces, max normal width 6.60e-07, 10s
+step 2: 1356 pieces, max normal width 1.18e-06, 32s
+step 3: 1656 pieces, max normal width 1.34e-06, 58s
+step 4: 2335 pieces, max normal width 1.24e-06, 96s
+step 5: 3318 pieces, max normal width 3.56e-06, 148s
+step 6: 7212 pieces, max normal width 2.49e-06, 264s
+  step 7: 36 retries
+step 7: 24208 pieces, max normal width 2.48e-06, 652s
+exit edges of set 0 Ea -> {'r'} Eb -> {'l'} OK
+exit edges of set 1 Ea -> {'l'} Eb -> {'r'} OK
+exit edges of set 2 Ea -> {'r'} Eb -> {'l'} OK
+exit edges of set 3 Ea -> {'l'} Eb -> {'r'} OK
+margins {'A': 0.0006689898390284943, 'U': 0.0002012245559867027, 'L': 8.44204637558005e-05}
+v2 protocol: hex transfer; max input scale max_k(|c_k|+sum|g_k|) = 0.2652196289070287; split children certified 42804, worst residual/pad 2.776e-02
+RESULT ALL COVERINGS VERIFIED (D-containment of intermediate boundaries checked separately)

@@ -1,0 +1,52 @@
+slopes [0.018990463256835937, 0.018998092651367187]  K=7 smax=5e-05 smaxg=5e-05
+set 0 U-Ea>0 on (tBL,tBR] True 0.17497178219663656
+set 0 Eb-Ea>0 on [tBR,tTL] True 0.00015841220910023772
+set 0 Eb-L>0 on [tTL,tTR) True 0.1551763434461692
+set 0 Mid-Ea>0 on (a,b] True 0.15537249702369899
+set 0 Eb-Mid>0 on [a,b) True 0.17480706529844592
+set 1 U-Ea>0 on (tBL,tBR] True 0.19259367671315888
+set 1 Eb-Ea>0 on [tBR,tTL] True 0.00015474504055962009
+set 1 Eb-L>0 on [tTL,tTR) True 0.17687451202041446
+set 1 Mid-Ea>0 on (a,b] True 0.17841658963528137
+set 1 Eb-Mid>0 on [a,b) True 0.19054878179004686
+set 2 U-Ea>0 on (tBL,tBR] True 0.2239242749047654
+set 2 Eb-Ea>0 on [tBR,tTL] True 0.00010277519704459804
+set 2 Eb-L>0 on [tTL,tTR) True 0.213265106937517
+set 2 Mid-Ea>0 on (a,b] True 0.2174734600138169
+set 2 Eb-Mid>0 on [a,b) True 0.2203529731411156
+set 3 U-Ea>0 on (tBL,tBR] True 0.192374248401769
+set 3 Eb-Ea>0 on [tBR,tTL] True 0.00013289211523379203
+set 3 Eb-L>0 on [tTL,tTR) True 0.2040964175667766
+set 3 Mid-Ea>0 on (a,b] True 0.20215125530600442
+set 3 Eb-Mid>0 on [a,b) True 0.1937702477218725
+set 4 U-Ea>0 on (tBL,tBR] True 0.1717017112092628
+set 4 Eb-Ea>0 on [tBR,tTL] True 0.00013751812788466149
+set 4 Eb-L>0 on [tTL,tTR) True 0.1938989654567181
+set 4 Mid-Ea>0 on (a,b] True 0.19041896433815605
+set 4 Eb-Mid>0 on [a,b) True 0.17276076848250005
+disjoint 0 1 True 5.80995117270141e-05
+disjoint 0 2 True 0.0
+disjoint 0 3 True 0.0
+disjoint 0 4 True 0.0
+disjoint 1 2 True 0.00027507444614961523
+disjoint 1 3 True 0.0
+disjoint 1 4 True 0.0
+disjoint 2 3 True 0.0
+disjoint 2 4 True 0.0
+disjoint 3 4 True 0.00024479003333405377
+step 1: 806 pieces, max normal width 5.06e-07, 13s
+step 2: 890 pieces, max normal width 1.35e-06, 28s
+step 3: 1052 pieces, max normal width 1.32e-06, 45s
+step 4: 1521 pieces, max normal width 1.79e-06, 69s
+  step 5: 6 retries
+step 5: 2065 pieces, max normal width 3.83e-06, 102s
+step 6: 8478 pieces, max normal width 2.51e-06, 239s
+step 7: 25817 pieces, max normal width 2.66e-06, 654s
+exit edges of set 0 Ea -> {'r'} Eb -> {'l'} OK
+exit edges of set 1 Ea -> {'l'} Eb -> {'r'} OK
+exit edges of set 2 Ea -> {'r'} Eb -> {'l'} OK
+exit edges of set 3 Ea -> {'l'} Eb -> {'r'} OK
+exit edges of set 4 Ea -> {'r'} Eb -> {'l'} OK
+margins {'A': 0.0010366754985862703, 'U': 0.00017977752296924836, 'L': 5.996379000416623e-05}
+v2 protocol: hex transfer; max input scale max_k(|c_k|+sum|g_k|) = 0.26536223201377335; split children certified 44652, worst residual/pad 2.776e-02
+RESULT ALL COVERINGS VERIFIED (D-containment of intermediate boundaries checked separately)

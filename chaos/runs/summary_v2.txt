@@ -1,0 +1,12 @@
+Theorem 1 (P^4) done 84/84
+  all verified: True  margins identical to original: True
+  pieces max 7232  max normal half-width (all steps) 3.85e-06  time 53-289 s
+  min A 7.814650133e-05 U 1.125171835e-05 L 1.038824818e-05
+  min q lower bound 0.022698385930687584 ['T4_1299']
+  D cells max 1229  input scale max 0.269713  split certificates 263596, worst residual/pad 2.775e-02
+Theorem 2 (P^7) done 9/9
+  all verified: True  margins identical to original: True
+  pieces max 25817  max normal half-width (all steps) 4.03e-06  time 331-683 s
+  min A 0.000388550744 U 0.0001750845013 L 5.970934467e-05
+  min q lower bound 0.02335011307362208 ['M0.018968_0_1']
+  D cells max 4321  input scale max 0.265381  split certificates 344895, worst residual/pad 2.776e-02
