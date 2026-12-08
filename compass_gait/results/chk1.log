@@ -1,0 +1,3 @@
+other multipliers: lambda2+lambda3 [-0.1993846480 +/- 2.64e-11] lambda2*lambda3 [-0.03223420176 +/- 3.86e-12] inside unit circle: True
+d q_minus/d gamma along branch [-44.78134850 +/- 3.31e-9]
+stride 0 strike check True 

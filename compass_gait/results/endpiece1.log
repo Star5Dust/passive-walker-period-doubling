@@ -1,0 +1,5 @@
+Krawczyk on W: True max ratio 0.566
+d q_minus / d gamma along the branch on W: -44.7811 +/- 37 negative: True
+Jury p(1), q_minus, 1-|a0|, c4 on W: ['2.33429 +/- 0.36', '8.71786e-06 +/- 0.36', '0.967766 +/- 0.11', '0.793152 +/- 0.35']
+other Jury conditions: True  strike: True
+ALL OK

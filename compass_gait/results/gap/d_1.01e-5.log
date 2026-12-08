@@ -1,0 +1,32 @@
+  newton 0 res 6.89e-13
+  newton 1 res 9.47e-25
+  newton 2 res 3.02e-36
+  newton 3 res 2.95e-36
+  newton 4 res 3.11e-36
+thin Krawczyk at b=0 (radius 1e-28): True  gamma(0) in [0.076635631575613444540374403291202149 +/- 6.03e-37]
+b=0 point inside the certified single-shooting PD enclosure: True
+|Z_b| at b=0 (max component): 352
+  hull evaluation D=3: 49 s, max hull radius 7.27e-05
+  Krawczyk ok=True ratio=0.375 |I-CJ|_inf=0.201
+  gamma_b = 22.131987 +/- 0.17 positive: True | other Jury: True ['9.3534697e-08 +/- 0.012', '2.2105233 +/- 0.012', '0.99896096 +/- 0.0026', '0.89588458 +/- 0.01'] | strike: True
+{
+ "ok": true,
+ "ratio": 0.37531220411128857,
+ "Rnorm": 0.2006437701077684,
+ "gamma_b": "22.131987 +/- 0.17",
+ "gamma_b_pos": true,
+ "jury": [
+  "9.3534697e-08 +/- 0.012",
+  "2.2105233 +/- 0.012",
+  "0.99896096 +/- 0.0026",
+  "0.89588458 +/- 0.01"
+ ],
+ "others": true,
+ "strike": true,
+ "gamma": "0.076635633 +/- 1.2e-09",
+ "a1": 1.01e-05,
+ "b1": 1.0200999999999999e-10,
+ "point_ok": true,
+ "same_as_pdcert": true,
+ "gamma0": "[0.076635631575613444540374403291202149 +/- 6.03e-37]"
+}

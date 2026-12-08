@@ -1,0 +1,9 @@
+intervals: 18  a from 0.0038 down to 1e-05
+1. contiguous: True  tube domains cover their intervals: True
+2. all 17 consecutive tubes linked: True  (largest image/box ratio 0.262)
+3. lowest tube linked to the local box at a = 1e-05 (local box valid for a <= 1.01e-05): True  (ratios 0.5117067517884806, None)
+4. top interval a in [0.003799999, 0.0038]: all four Jury conditions: True (lower bounds ['0.067', '2.14', '0.999', '0.898']); gamma >= 0.07695530011736204268486148 > 0.07691614695459016: True
+5. smallest stored lower bound of d gamma/d a over the tubes: 0.0003751 ; smallest lower bounds of the other three Jury quantities: ['1.2', '0.772', '0.0124']
+   local box flags: {'ok': True, 'gamma_b_pos': True, 'others': True, 'strike': True, 'point_ok': True, 'same_as_pdcert': True}  gamma_b = 22.131987 +/- 0.17  gamma(0) in [0.076635631575613444540374403291202149 +/- 6.03e-37]
+RESULT: ALL CHECKS PASSED
+=> for every a in (0, 0.0038] there is a period-2 gait on one continuous branch through the period-doubling point, gamma(a) is strictly increasing from gamma1* to at least 0.07695530011736204268486148, and every gait on it is asymptotically stable and satisfies the strike conditions.

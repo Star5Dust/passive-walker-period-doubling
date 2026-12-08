@@ -1,0 +1,6 @@
+slope tubes: 142 checked, 0 failed, largest (|v|d + E)/radius(U) = 1.000000
+RESULT: ALL TUBE DOMAINS OK
+slope tubes: 207 checked, 0 failed, largest (|v|d + E)/radius(U) = 1.000000
+RESULT: ALL TUBE DOMAINS OK
+amp tubes: 18 checked, 0 failed, largest (|v|d + E)/radius(U) = 1.000000
+RESULT: ALL TUBE DOMAINS OK
